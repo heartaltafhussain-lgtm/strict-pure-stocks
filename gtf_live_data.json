@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "timestamp": "2026-12-03 18:04:32 IST",
+  "date": "2026-12-05",
+  "timestamp": "2026-12-05 00:31:45 IST",
   "passwordRef": "7004602",
   "version": "v4.0 Strict Filter (Backtest-Tested)",
   "strictFilter": {
@@ -29,12 +29,12 @@
   },
   "scanStats": {
     "universe": 500,
-    "ohlcOk": 498,
-    "scanned": 498,
-    "failed": 2,
-    "inZone": 129,
+    "ohlcOk": 499,
+    "scanned": 499,
+    "failed": 1,
+    "inZone": 130,
     "demand": 63,
-    "supply": 65,
+    "supply": 66,
     "equilibrium": 1,
     "buyReady": 1
   },
@@ -81,7 +81,7 @@
       "type": "NEUTRAL",
       "score": "LIVE",
       "ltp": "NSE 500",
-      "desc": "Only stocks sitting IN/NEAR a valid unmitigated 1D or 1M GTF zone on 2026-12-03.",
+      "desc": "Only stocks sitting IN/NEAR a valid unmitigated 1D or 1M GTF zone on 2026-12-05.",
       "bonus": "AUTO"
     },
     {
@@ -107,12 +107,12 @@
     {
       "id": "IT",
       "name": "NIFTY IT",
-      "status": "EQUILIBRIUM",
-      "type": "NEUTRAL",
-      "score": "8.0 A",
+      "status": "NEAR SUPPLY",
+      "type": "SUPPLY",
+      "score": "8.5 A",
       "ltp": "—",
-      "desc": "NIFTY IT: 2 demand / 2 supply zone stocks in today's auto-filter. IT / tech names.",
-      "bonus": "+1.0 PT TREND"
+      "desc": "NIFTY IT: 2 demand / 3 supply zone stocks in today's auto-filter. IT / tech names.",
+      "bonus": "0.0 PTS (Supply Near)"
     },
     {
       "id": "AUTO",
@@ -2464,6 +2464,27 @@
       "w_trend": "1W UP • 20 EMA BULLISH",
       "tests_count": 4,
       "fresh_badge": "🔴 4 TESTS (WEAK)",
+      "vol_expl": "NORMAL VOL",
+      "secBonus": "+0.0 PTS",
+      "combo": "3.0 / 10 SUPPLY",
+      "sig": "NEAR SUPPLY",
+      "watch": true,
+      "rel": "NEAR",
+      "firstTop3Date": null
+    },
+    {
+      "sym": "AFFLE",
+      "comp": "Affle 3i Ltd.",
+      "sector": "IT",
+      "type": "SUPPLY",
+      "ltp": 1617.6,
+      "z1d": "1626.1 - 1655.0 RD SUPPLY",
+      "s1d": "3.0 C",
+      "z1m": "1251.3 - 1335.3 DR DEMAND",
+      "s1m": "4.5 C",
+      "w_trend": "1W UP • 20 EMA BULLISH",
+      "tests_count": 2,
+      "fresh_badge": "🔴 2 TESTS (WEAK)",
       "vol_expl": "NORMAL VOL",
       "secBonus": "+0.0 PTS",
       "combo": "3.0 / 10 SUPPLY",
